@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio — Alexey Miagkikh" />
+  <title>Alexey Miagkikh — Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Topbar -->
+  <nav class="nav" aria-label="Основная навигация">
+    <div class="nav-inner">
+      <a class="brand" href="#home" aria-label="На главную">AM</a>
+      <div class="nav-right">
+        <div class="nav-links" id="nav-menu">
+          <a href="#about">Обо мне</a>
+          <a href="#skills">Навыки</a>
+          <a href="#projects">Работы</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему" aria-pressed="false">🌙</button>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-controls="nav-menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO split (лево контент / право фото со скошенным фоном) -->
+<header class="hero-split" id="home" role="banner">
+  <div class="hero-shape" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">Hi, I’m</p>
+      <h1>Alexey Miagkikh</h1>
+      <p class="lead">Java / Frontend Developer. Делаю проекты на Java/Spring и развиваю фронтенд (HTML, CSS, JS, React).</p>
+
+      <div class="greet card">
+        <p id="greeting-text" class="greet-text">Добро пожаловать!</p>
+        <div class="greet-row">
+          <input id="name-input" class="greet-input" type="text" placeholder="Ваше имя" autocomplete="name" />
+          <button id="save-name" class="btn btn-primary" type="button">Сохранить</button>
+          <button id="clear-name" class="btn btn-ghost" type="button">Сброс</button>
+        </div>
+      </div>
+
+      <!-- Блок кнопок cta-row удалён -->
+
+      <ul class="stats">
+        <li><strong>8+</strong><span>пет-проектов</span></li>
+        <li><strong>Java</strong><span>Spring / JavaFX</span></li>
+        <li><strong>Frontend</strong><span>React • JS</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-photo">
+  <div class="photo-wrap">
+    <img
+      src="me-hero.jpg"
+      alt="Alexey Miagkikh"
+      width="900"
+      height="900"
+      loading="lazy"
+    />
+  </div>
+</div>
+
+</header>
+
+
+  <!-- ABOUT -->
+  <section id="about" class="section card" aria-labelledby="h-about">
+    <h2 id="h-about">Обо мне</h2>
+    <p>Студент из Бишкека и начинающий Java-разработчик. Цель — вырасти до full-stack инженера, собирать сильные проекты и писать поддерживаемый код.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section card" aria-labelledby="h-skills">
+    <h2 id="h-skills">Навыки</h2>
+    <div class="skills-grid">
+      <div class="skill"><span>☕</span>Java</div>
+      <div class="skill"><span>🌱</span>Spring Boot</div>
+      <div class="skill"><span>🖥️</span>JavaFX</div>
+      <div class="skill"><span>⚛️</span>React</div>
+      <div class="skill"><span>⚡</span>JavaScript</div>
+      <div class="skill"><span>🎨</span>CSS</div>
+      <div class="skill"><span>🌐</span>HTML</div>
+      <div class="skill"><span>🐳</span>Docker</div>
+      <div class="skill"><span>🐙</span>GitHub</div>
+      <div class="skill"><span>🧪</span>JUnit</div>
+      <div class="skill"><span>🗃️</span>SQL</div>
+      <div class="skill"><span>🔧</span>REST API</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS / gallery -->
+  <section id="projects" class="section card" aria-labelledby="h-projects">
+    <h2 id="h-projects">Работы</h2>
+    <div class="gallery">
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/MediaPlayer2Attempt" target="_blank" rel="noopener"><span>Media Player</span></a>
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/spring-boot-guide-main" target="_blank" rel="noopener"><span>Spring Boot Guide</span></a>
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/PhysicsGeomOpticsProject" target="_blank" rel="noopener"><span>Geom Optics</span></a>
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/AlexeyColoredPictureProject" target="_blank" rel="noopener"><span>Colored Picture</span></a>
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/backend_project_leha" target="_blank" rel="noopener"><span>Backend Project</span></a>
+      <a class="tile" href="https://github.com/AlexeyMiagkikh/FloppaClicker" target="_blank" rel="noopener"><span>Floppa Clicker</span></a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section card" aria-labelledby="h-contact">
+    <h2 id="h-contact">Контакты</h2>
+    <form class="contact-form" onsubmit="return false;">
+      <input type="text" placeholder="Ваше имя" autocomplete="name" />
+      <input type="email" placeholder="Email" autocomplete="email" />
+      <textarea rows="4" placeholder="Сообщение"></textarea>
+      <button class="btn btn-primary" type="submit">Отправить</button>
+    </form>
+    <p class="contact-links">
+      <a href="tel:+996555353525">+996 555 35 35 25</a> ·
+      <a href="mailto:m.alex2018@mail.ru">m.alex2018@mail.ru</a> ·
+      <a href="https://github.com/AlexeyMiagkikh" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Alexey Miagkikh</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+<!-- PROJECTS / gallery -->
+<section id="projects" class="section card" aria-labelledby="h-projects">
+  <h2 id="h-projects">Работы</h2>
+  <p>Учебные проекты по фронтенду и Java, которые я делаю для портфолио.</p>
+
+  <!-- FRONTEND ПРОЕКТЫ -->
+  <h3 class="projects-group-title">Frontend (HTML, CSS, JavaScript)</h3>
+  <div class="gallery">
+    <!-- 1. Currency Converter -->
+    <a class="tile" href="https://ТВОЯ_ССЫЛКА_НА_CURRENCY_CONVERTER" target="_blank" rel="noopener">
+      <span>Currency Converter</span>
+      <small>Конвертер валют с актуальными курсами</small>
+    </a>
+
+    <!-- 2. Weather App -->
+    <a class="tile" href="https://ТВОЯ_ССЫЛКА_НА_WEATHER_APP" target="_blank" rel="noopener">
+      <span>Weather App</span>
+      <small>Прогноз погоды на 5 дней по городу</small>
+    </a>
+
+    <!-- 3. To-Do List -->
+    <a class="tile" href="https://ТВОЯ_ССЫЛКА_НА_TODO_LIST" target="_blank" rel="noopener">
+      <span>To-Do List</span>
+      <small>Список задач с фильтрами и анимацией</small>
+    </a>
+  </div>
+
+  <!-- JAVA / BACKEND ПРОЕКТЫ -->
+  <h3 class="projects-group-title">Java / Backend / Учебные проекты</h3>
+  <div class="gallery">
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/MediaPlayer2Attempt" target="_blank" rel="noopener"><span>Media Player</span></a>
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/spring-boot-guide-main" target="_blank" rel="noopener"><span>Spring Boot Guide</span></a>
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/PhysicsGeomOpticsProject" target="_blank" rel="noopener"><span>Geom Optics</span></a>
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/AlexeyColoredPictureProject" target="_blank" rel="noopener"><span>Colored Picture</span></a>
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/backend_project_leha" target="_blank" rel="noopener"><span>Backend Project</span></a>
+    <a class="tile" href="https://github.com/AlexeyMiagkikh/FloppaClicker" target="_blank" rel="noopener"><span>Floppa Clicker</span></a>
+  </div>
+</section>
+
+</html>
